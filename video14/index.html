@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selector</title>
+    <style>
+        /* element selector */
+        div{
+            background-color: red;
+        }
+        /* class selector */
+        .red{
+            background-color: red;
+        }
+        /* ID selector */
+        #green{
+            background-color: green;
+        }
+        /* child selector */
+        div > p{
+            color: blue;
+            background-color:yellow;
+        }
+        /* descendant selector */
+        div p{
+            color: blueviolet;
+            background: #560808;
+        }
+         /* universal selector */
+         *{
+            margin: 0;
+            padding: 0;
+         }
+         /* pseudo selector */
+         a:visited{
+            color:pink;
+         }
+         a:link{
+            color: green;
+         }
+         a:active{
+            background-color: red;
+         }
+         a:hover{
+            background: #eb6e00;
+         }
+
+    </style>
+</head>
+<body>
+    <div class = "red">
+        i am a div
+        <p>i am para inside div</p>
+    </div>
+    <div id="green">
+        this is another div
+    </div>
+    <div>
+        <article>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore iste quis quam eaque ipsa eligendi cum qui, voluptatibus itaque. Quis unde voluptatem harum.</p>
+        </article>
+    </div>
+    <a href="https://www.google.com">go to google</a><br>
+    <a href="https://www.facebook.com">go to facebook</a>
+</body>
+</html>
